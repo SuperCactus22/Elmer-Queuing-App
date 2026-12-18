@@ -1,0 +1,10 @@
+# ---------- ignore everything by default ----------
+/*
+
+# ---------- then allow only these ----------
+!*.py
+!*/
+!.gitignore
+!.gitattributes
+!requirements.txt
+!README.md
